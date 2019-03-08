@@ -26,4 +26,17 @@ Plane of Array Irradiance
 Relative Humidity
 Surface temperature
 Surface wind speed
+
+Irradiance loss factor:
+  - Units: %
+  - Definition: applied to POA irradiance after reflection losses but before spectral mismatch losses.
+  - Default: 0
+DC loss factor: 
+  - Units: %
+  - Definition: applied to DC current. 
+  - Default: 0
+AC loss factor: 
+  - Units: %
+  - Definition: applied to inverter power output.
+  - Default: 0
 ```
